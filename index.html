@@ -435,7 +435,7 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
     <div class="two">
       <div class="panel"><div class="bars" id="cCmp"></div><p class="src" style="margin-top:10px">Misma recaudación en todos: 109,8 M US$. Saldo fiscal cero.</p></div>
       <div style="display:grid;gap:14px">
-        <div class="card"><h3>E2 · ¿Qué pasa si los productores gastan el subsidio en consumo?</h3><p>Si los productores familiares gastan el subsidio como ingreso en lugar de usarlo en la producción, no bajan costos ni precios: 942 puestos (1.624 en el cerrado), 8,6 por millón recaudado: es el piso. Si una parte φ se usa en la producción, el empleo abierto es 942 + 1.156 φ. El escenario central supera al piso si |ε<sub>x</sub>| &gt; 0,56.</p></div>
+        <div class="card"><h3>E2 · ¿Qué pasa si los productores gastan el subsidio en consumo?</h3><p>Si los productores familiares gastan el subsidio como ingreso en lugar de usarlo en la producción, no bajan costos ni precios: 942 puestos (1.624 en el cerrado), 8,6 por millón recaudado. Si una parte φ se usa en la producción, el empleo abierto es 942 + 1.156 φ. El escenario central supera a E2 si |ε<sub>x</sub>| &gt; 0,56.</p></div>
         <div class="card"><h3 style="color:var(--och)">E3 · ¿Qué pasa si los propietarios trasladan el impuesto al arriendo?</h3><p>En la tierra arrendada (26 % de la superficie, CGA 2011) el propietario traslada el impuesto entero al arrendatario: el precio empresarial sube 0,74 %, pero el empleo crece 1.827 puestos (2.337 en el cerrado), el 87 % del central. El supuesto ricardiano importa para la producción, no para el signo del efecto sobre el empleo.</p></div>
       </div>
     </div>
@@ -451,7 +451,7 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
         <label for="iT"><b>Alícuota del tramo superior <output id="oT"></output></b><input id="iT" type="range" min="0" max="1.5" step="0.05" value="0.5"><small>El tramo de 1.000 a 2.500 ha paga la mitad.</small></label>
         <label for="iE"><b>Elasticidad de las exportaciones <output id="oE"></output></b><input id="iE" type="range" min="-3" max="0" step="0.05" value="-1"><small>Cuánto más compra el exterior si el precio baja 1 %.</small></label>
         <label for="iG"><b>Propensión a consumir de los propietarios <output id="oG"></output></b><input id="iG" type="range" min="0" max="1" step="0.05" value="0.5"><small>Qué parte del impuesto deja de gastarse en consumo.</small></label>
-        <label for="iP"><b>Subsidio usado en la producción <output id="oP"></output></b><input id="iP" type="range" min="0" max="1" step="0.05" value="1"><small>100 %: escenario central. 0 %: los productores lo gastan en consumo (E2, piso).</small></label>
+        <label for="iP"><b>Subsidio usado en la producción <output id="oP"></output></b><input id="iP" type="range" min="0" max="1" step="0.05" value="1"><small>100 %: escenario central. 0 %: los productores lo gastan en consumo (E2).</small></label>
         <label for="iA"><b>Superficie que traslada el impuesto al arriendo <output id="oA"></output></b><input id="iA" type="range" min="0" max="0.3" step="0.01" value="0"><small>En % de la superficie total. 0 %: los propietarios absorben el impuesto. 26 %: E3, toda la tierra arrendada traslada el impuesto entero. No puede superar la parte del subsidio usada en la producción.</small></label>
         <div class="row"><button class="chip" id="pBase" type="button" aria-pressed="true">Escenario central</button><button class="chip" id="pE2" type="button" aria-pressed="false">E2: subsidio a consumo</button><button class="chip" id="pE3" type="button" aria-pressed="false">E3: traslado al arriendo</button><button class="chip" id="pLow" type="button" aria-pressed="false">Exterior poco sensible</button><button class="chip" id="pHigh" type="button" aria-pressed="false">Propietarios gastan todo</button></div>
       </div>
@@ -469,12 +469,12 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
   <div class="wrap">
     <div><p class="tag">14 · Conclusiones</p><h2>Gravar la tierra concentrada para subsidiar la producción familiar crea empleo con un costo chico en precios</h2></div>
     <div class="cards">
-      <div class="card ok"><span class="n">H1</span><h3>Confirmada</h3><p>El empleo sube entre 2.099 y 2.762 puestos; el 91 % en la producción familiar.</p></div>
+      <div class="card ok"><span class="n">H1</span><h3>Confirmada</h3><p>El empleo sube entre 2.099 (piso, modelo abierto) y 2.762 puestos (techo, cerrado); el 91 % en la producción familiar.</p></div>
       <div class="card ok"><span class="n">H2</span><h3>Confirmada</h3><p>Familiar −7,4 %, alimentos −0,9 %, índice de precios del consumo −0,1 %. Aun si el impuesto se trasladara al arriendo (E3), el índice bajaría.</p></div>
       <div class="card ok"><span class="n">H3</span><h3>Confirmada</h3><p>La magnitud depende de la demanda externa; el signo se mantiene con cualquier elasticidad mayor que 0,20.</p></div>
     </div>
     <div class="kpis">
-      <div class="kpi"><strong>19 vs 9</strong><span>puestos por millón recaudado: subsidio usado en la producción frente a gastado en consumo (E2, piso; modelo abierto)</span></div>
+      <div class="kpi"><strong>19 vs 9</strong><span>puestos por millón recaudado: subsidio usado en la producción frente a gastado en consumo (E2; modelo abierto)</span></div>
       <div class="kpi"><strong>87 %</strong><span>del empleo del escenario central se mantiene aunque el impuesto se traslade al arriendo (E3)</span></div>
       <div class="kpi o"><strong>0,21 %</strong><span>del VAB: una política de reasignación, no de recaudación</span></div>
     </div>
@@ -571,7 +571,7 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
     <div><p class="tag">Anexo A5 · Robustez a las propensiones</p><h2>El empleo crece aunque los propietarios consumieran todo lo que pagan</h2></div>
     <div class="cards">
       <div class="card"><h3>Escenario central</h3><p class="eq">Δempleo = 3.277 − 2.356 · γ<sub>prop</sub></p><p>Con γ<sub>prop</sub> = 0,5: +2.099. Con γ<sub>prop</sub> = 1: +921. Es positivo para cualquier γ<sub>prop</sub> &lt; 1,39.</p></div>
-      <div class="card"><h3>E2, subsidio a consumo</h3><p class="eq">Δempleo = 2.355 · (γ<sub>fam</sub> − γ<sub>prop</sub>)</p><p>Con 0,9 y 0,5: +942. Con propensiones iguales sería nulo: el piso depende del supuesto.</p></div>
+      <div class="card"><h3>E2, subsidio a consumo</h3><p class="eq">Δempleo = 2.355 · (γ<sub>fam</sub> − γ<sub>prop</sub>)</p><p>Con 0,9 y 0,5: +942. Con propensiones iguales sería nulo: el resultado depende del supuesto.</p></div>
       <div class="card"><h3>Central frente a E2</h3><p class="eq">E1 − E2 = 3.277 − 2.355 · γ<sub>fam</sub></p><p>No depende de γ<sub>prop</sub> y es positivo para cualquier γ<sub>fam</sub> ≤ 1: usar el subsidio en la producción crea más empleo que gastarlo.</p></div>
     </div>
     <div class="panel"><p><b>Por qué ese orden.</b> Hipótesis clásica del ahorro (Kaldor, 1956; Kalecki): quienes perciben rentas y beneficios ahorran una fracción mayor. Jappelli y Pistaferri (2014): propensión media 0,48, de ≈ 0,65 en los hogares con menos liquidez a ≈ 0,30 en los más ricos. Dynan, Skinner y Zeldes (2004): la tasa de ahorro crece con el ingreso permanente. <b>Salvedad:</b> con riqueza ilíquida, como la tierra, la propensión puede ser alta (Kaplan, Violante y Weidner, 2014); por eso importa que el resultado se mantenga con γ<sub>prop</sub> = 1.</p><p class="src">Modelo abierto, cálculo propio: el impuesto resta 1.178 puestos con γ = 0,5 y el canal de precios del subsidio suma 3.277 con ε<sub>x</sub> = −1.</p></div>
@@ -617,7 +617,7 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
 <div class="ov" id="dEq" hidden role="dialog" aria-modal="true"><div class="ovc"><div class="dh"><h3>Cómo se encadenan los dos modelos</h3><button class="x" aria-label="Cerrar">✕</button></div><div class="db">
 <p class="eq">Δv<sub>AF</sub> = −s  ;  Δp = L′·Δv</p><p>El subsidio baja el costo no intermedio de la producción familiar en s = 7,24 % y el modelo de precios lo traslada a todos sus compradores.</p>
 <p class="eq">Δf<sub>i</sub> = (ε<sub>c,i</sub>·c<sub>i</sub> + ε<sub>x</sub>·e<sub>i</sub>)·Δp<sub>i</sub> − γ·R·b<sub>i</sub></p><p>Las elasticidades convierten la baja de precios en más demanda de hogares (c) y exportaciones (e). El impuesto resta el consumo que dejan de hacer los propietarios (γ = 0,5) con la canasta doméstica b.</p>
-<p class="eq">Δx = L·Δf  ;  ΔVAB = ŵ·Δx  ;  Δempleo = ℓ̂·Δx</p><p>ŵ y ℓ̂: VAB y puestos por dólar producido de cada sector. <b>Modelo abierto</b>: efectos directos e indirectos. <b>Modelo cerrado</b>: además, tres grupos de hogares gastan el ingreso que reciben (efecto inducido). Los cálculos se hicieron en planilla y se replicaron en Julia con resultados idénticos.</p>
+<p class="eq">Δx = L·Δf  ;  ΔVAB = ŵ·Δx  ;  Δempleo = ℓ̂·Δx</p><p>ŵ y ℓ̂: VAB y puestos por dólar producido de cada sector. <b>Modelo abierto</b>: efectos directos e indirectos; es el piso. <b>Modelo cerrado</b>: además, tres grupos de hogares gastan el ingreso que reciben (efecto inducido); es el techo. Los cálculos se hicieron en planilla y se replicaron en Julia con resultados idénticos.</p>
 <p class="eq">E2: Δf = (γ<sub>fam</sub> − γ)·R·b</p><p>Escenario alternativo del subsidio: los productores familiares lo gastan como ingreso (γ<sub>fam</sub> = 0,9); no cambian costos ni precios.</p>
 <p class="eq">E3: Δv<sub>AE</sub> = a·R / VBP<sub>AE</sub>  ;  consumo de propietarios −(1 − a)·γ·R·b</p><p>Escenario alternativo del impuesto: en la tierra arrendada (a = 0,26) el propietario traslada el impuesto al arriendo, que pasa a ser un costo de la producción empresarial.</p></div></div></div>
 
