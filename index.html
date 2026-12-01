@@ -435,8 +435,8 @@ html.deck .bgl,html.deck .wrap,html.deck .pl,html.deck .hero{--o:0}
     <div class="two">
       <div class="panel"><div class="bars" id="cCmp"></div><p class="src" style="margin-top:10px">Misma recaudación en todos: 109,8 M US$. Saldo fiscal cero.</p></div>
       <div style="display:grid;gap:14px">
-        <div class="card"><h3>E2 · ¿Qué pasa si los productores gastan el subsidio en consumo?</h3><p>Si los productores familiares gastan el subsidio como ingreso en lugar de usarlo en la producción, no bajan costos ni precios: 942 puestos (1.624 en el cerrado), 8,6 por millón recaudado. Si una parte φ se usa en la producción, el empleo abierto es 942 + 1.156 φ. El escenario central supera a E2 si |ε<sub>x</sub>| &gt; 0,56.</p></div>
-        <div class="card"><h3 style="color:var(--och)">E3 · ¿Qué pasa si los propietarios trasladan el impuesto al arriendo?</h3><p>En la tierra arrendada (26 % de la superficie, CGA 2011) el propietario traslada el impuesto entero al arrendatario: el precio empresarial sube 0,74 %, pero el empleo crece 1.827 puestos (2.337 en el cerrado), el 87 % del central. El supuesto ricardiano importa para la producción, no para el signo del efecto sobre el empleo.</p></div>
+        <div class="card" style="border-left:6px solid var(--mint)"><h3 style="color:#23805A">E2 · ¿Qué pasa si los productores gastan el subsidio en consumo?</h3><p>Si los productores familiares gastan el subsidio como ingreso en lugar de usarlo en la producción, no bajan costos ni precios: 942 puestos (1.624 en el cerrado), 8,6 por millón recaudado. Si una parte φ se usa en la producción, el empleo abierto es 942 + 1.156 φ. El escenario central supera a E2 si |ε<sub>x</sub>| &gt; 0,56.</p></div>
+        <div class="card" style="border-left:6px solid var(--och)"><h3 style="color:#94691A">E3 · ¿Qué pasa si los propietarios trasladan el impuesto al arriendo?</h3><p>En la tierra arrendada (26 % de la superficie, CGA 2011) el propietario traslada el impuesto entero al arrendatario: el precio empresarial sube 0,74 %, pero el empleo crece 1.827 puestos (2.337 en el cerrado), el 87 % del central. El supuesto ricardiano importa para la producción, no para el signo del efecto sobre el empleo.</p></div>
       </div>
     </div>
   </div>
@@ -706,7 +706,7 @@ drawCant(false);
 
 /* 11. comparación */
 const CMP = {"E1": {"a": {"dempleo": 2098.58, "dVBP": 82.72, "dVAB": 31.18}, "c": {"dempleo": 2762.47, "dVBP": 121.04, "dVAB": 54.41}}, "E2": {"a": {"dempleo": 942.38, "dVBP": 54.39, "dVAB": 32.98}, "c": {"dempleo": 1623.94, "dVBP": 93.73, "dVAB": 56.82}}, "E3": {"a": {"dempleo": 1827.28, "dVBP": 60.07, "dVAB": 22.03}, "c": {"dempleo": 2337.03, "dVBP": 89.49, "dVAB": 39.87}}};
-const sc = [["E1 central, abierto", "E1", "a", C.g], ["E1 central, cerrado", "E1", "c", C.g], ["E2 subsidio a consumo, abierto", "E2", "a", C.och], ["E2 subsidio a consumo, cerrado", "E2", "c", C.och], ["E3 traslado al arriendo, abierto", "E3", "a", C.mint], ["E3 traslado al arriendo, cerrado", "E3", "c", C.mint]];
+const sc = [["E1 central, abierto", "E1", "a", C.g], ["E1 central, cerrado", "E1", "c", C.g], ["E2 subsidio a consumo, abierto", "E2", "a", C.mint], ["E2 subsidio a consumo, cerrado", "E2", "c", C.mint], ["E3 traslado al arriendo, abierto", "E3", "a", C.och], ["E3 traslado al arriendo, cerrado", "E3", "c", C.och]];
 const met = [["Empleo", "dempleo", 0, " puestos"], ["Producción", "dVBP", 1, " M US$"], ["Valor agregado", "dVAB", 1, " M US$"], ["Puestos por M US$ recaudado", "ppm", 1, ""]];
 let mi = 0;
 const val = (col, suf, k) => k === "ppm" ? CMP[col][suf].dempleo / D.R0 : CMP[col][suf][k];
